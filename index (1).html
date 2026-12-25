@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Send a song request to Brassow Music Corner.">
+  <title>Song Requests | Brassow Music Corner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #30271f;
+      --muted: #76695a;
+      --cream: #f4eddf;
+      --paper: #fffaf0;
+      --wood: #493326;
+      --wood-light: #76543b;
+      --gold: #b18a50;
+      --line: #dfd1bc;
+      --sage: #68705a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background:
+        radial-gradient(ellipse at 10% 0%, rgba(177,138,80,.12), transparent 36rem),
+        var(--cream);
+      font-family: "DM Sans", sans-serif; line-height: 1.65;
+    }
+    a { color: inherit; }
+    .shell { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+    header { background: var(--wood); color: var(--cream); border-bottom: 4px solid var(--gold); }
+    .topbar { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:20px 0; }
+    .brand { display:flex; align-items:center; gap:13px; text-decoration:none; }
+    .brand-mark { width:44px; height:44px; display:grid; place-items:center; border:1px solid rgba(244,237,223,.55); border-radius:50%; color:#e5c995; font-family:"Playfair Display",serif; font-size:22px; }
+    .brand-name { font-family:"Playfair Display",serif; font-size:19px; line-height:1.15; }
+    .brand-name small { display:block; color:#d6bd91; font:600 9px "DM Sans",sans-serif; letter-spacing:.22em; margin-top:5px; }
+    .hero { padding:76px 0 58px; display:grid; grid-template-columns:1.1fr .9fr; gap:52px; align-items:center; }
+    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:.2em; font-size:11px; font-weight:700; }
+    h1,h2,h3 { font-family:"Playfair Display",serif; font-weight:600; line-height:1.15; }
+    h1 { font-size:clamp(42px,6vw,66px); margin:15px 0 18px; letter-spacing:-.035em; }
+    h2 { font-size:clamp(29px,4vw,38px); margin:8px 0 14px; }
+    .hero p { max-width:560px; color:var(--muted); font-size:17px; }
+    .room-art { min-height:270px; position:relative; overflow:hidden; border-radius:5px; background:linear-gradient(145deg,#725139,#3d2a20 72%); box-shadow:0 18px 40px rgba(48,39,31,.18); display:flex; align-items:center; justify-content:center; }
+    .room-art:before { content:""; position:absolute; inset:18px; border:1px solid rgba(232,211,174,.35); }
+    .music-note { color:#e8d3ae; font-family:"Playfair Display",serif; font-size:112px; opacity:.88; transform:rotate(-8deg); }
+    .art-caption { position:absolute; bottom:30px; left:30px; color:#eadbc3; font:italic 15px "Playfair Display",serif; }
+    .section { padding:44px 0 76px; border-top:1px solid var(--line); }
+    .request-wrap { background:#e8decd; border:1px solid #d6c5aa; border-radius:6px; padding:clamp(25px,5vw,48px); display:grid; grid-template-columns:.9fr 1.1fr; gap:40px; align-items:center; }
+    .request-wrap p { color:var(--muted); max-width:430px; }
+    form { display:flex; flex-direction:column; gap:11px; }
+    label { font-size:12px; font-weight:700; }
+    input, textarea { width:100%; padding:14px 13px; border:1px solid #cbb99e; border-radius:4px; background:#fffdf8; color:var(--ink); font:14px "DM Sans",sans-serif; }
+    textarea { min-height:112px; resize:vertical; }
+    button { padding:14px; border:0; border-radius:4px; background:var(--wood); color:white; font:700 13px "DM Sans",sans-serif; cursor:pointer; }
+    button:hover { background:var(--wood-light); }
+    .fineprint { color:var(--muted); font-size:11px; }
+    footer { background:var(--wood); color:#e8dece; padding:27px 0; font-size:12px; }
+    .footer-inner { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    @media (max-width:760px) {
+      .topbar { align-items:flex-start; flex-direction:column; }
+      .hero { grid-template-columns:1fr; padding:54px 0 42px; gap:30px; }
+      .room-art { min-height:220px; }
+      .request-wrap { grid-template-columns:1fr; gap:18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell topbar">
+      <a class="brand" href="#top" aria-label="Song requests home">
+        <span class="brand-mark">B</span>
+        <span class="brand-name">Brassow Music Corner<small>SONG REQUESTS</small></span>
+      </a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="shell hero">
+      <div>
+        <div class="eyebrow">A tune you'd like to hear?</div>
+        <h1>Make a<br>song request.</h1>
+        <p>Have a song in mind? Send it my way. I'm always happy to hear what you'd like to listen to.</p>
+      </div>
+      <div class="room-art" role="img" aria-label="Warm, wood-toned music-room inspired graphic">
+        <div class="music-note">♫</div>
+        <div class="art-caption">Every good set starts somewhere.</div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="shell">
+        <div class="request-wrap">
+          <div>
+            <div class="eyebrow">The request box</div>
+            <h2>What's on your mind?</h2>
+            <p>Fill in your name and the song you'd like to request. Include the artist if you know it.</p>
+          </div>
+          <form action="https://formsubmit.co/cbrassowmusic@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New song request — Brassow Music Corner">
+            <input type="hidden" name="_template" value="table">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your name" autocomplete="name" maxlength="100" required>
+            <label for="song">Song request</label>
+            <textarea id="song" name="song_request" placeholder="Song title — Artist" maxlength="500" required></textarea>
+            <button type="submit">Send my request</button>
+            <div class="fineprint">Thanks for the suggestion! Your request will be sent directly to me.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <span>© <span id="year"></span> Brassow Music Corner</span>
+      <span>Made for sharing music with friends.</span>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
